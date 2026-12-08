@@ -33,6 +33,10 @@ Or skip steps 2 to 4 by running this in Terminal after step 1:
 xattr -dr com.apple.quarantine /Applications/Wiger.app
 ```
 
+### Updating
+
+Wiger checks for new releases. When one is out, a banner appears at the top of its menu: **Update with Homebrew** or **Download DMG**. Neither triggers the security prompt, and your permissions stay.
+
 ### First launch: permissions
 
 Wiger lives in the menu bar. Its menu shows a **Permissions** card on first launch:

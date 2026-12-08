@@ -58,9 +58,12 @@ Dims everything behind the active window, with an adjustable level. Pauses while
 
 All settings live in the menu bar, and every slider has recommended presets.
 
+### Updates
+When a new version is out, a banner appears at the top of Wiger's menu and a small dot on its menu bar icon. Choose **Update with Homebrew** (runs in the background with a progress bar, then **Restart Now**) or **Download DMG**. Your settings and permissions stay.
+
 ## Privacy
 
-Wiger never connects to the internet. Window previews stay in memory and are never saved or sent anywhere.
+Window previews stay in memory and are never saved or sent anywhere. The only network request is the update check, a plain request to this repo's Releases page with no data about you; turn it off in **General → Check for updates**.
 
 ## Support and follow
 
