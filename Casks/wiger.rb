@@ -7,7 +7,7 @@ cask "wiger" do
   desc "Window switcher (Cmd-Tab) with live previews, Dock previews and window focus"
   homepage "https://github.com/geezowl/wiger"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Wiger.app"
 

@@ -14,10 +14,11 @@ Downloads the latest release, installs `Wiger.app` into Applications (replacing 
 
 ```sh
 brew tap geezowl/wiger https://github.com/geezowl/wiger
+brew trust geezowl/wiger
 brew install --cask geezowl/wiger/wiger
 ```
 
-Update with `brew update && brew upgrade --cask geezowl/wiger/wiger`.
+`brew trust` is needed once on recent Homebrew versions, which only load casks from third-party taps you have trusted. Update with `brew update && brew upgrade --cask geezowl/wiger/wiger`.
 
 ### Option 3: DMG (the .app)
 

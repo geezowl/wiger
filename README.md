@@ -32,6 +32,7 @@ Or with Homebrew:
 
 ```sh
 brew tap geezowl/wiger https://github.com/geezowl/wiger
+brew trust geezowl/wiger
 brew install --cask geezowl/wiger/wiger
 ```
 

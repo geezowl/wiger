@@ -24,7 +24,8 @@ echo "Downloading Wiger $VERSION..."
 curl -fL --progress-bar -o "$TMP/Wiger.dmg" "https://github.com/$REPO/releases/download/$TAG/Wiger-$VERSION.dmg"
 hdiutil attach -quiet -nobrowse -readonly -mountpoint "$TMP/mnt" "$TMP/Wiger.dmg"
 
-if pgrep -xq Wiger; then
+# Quit a running copy only when replacing the one in /Applications.
+if [ "$APPDIR" = /Applications ] && pgrep -xq Wiger; then
   echo "Quitting the running Wiger..."
   osascript -e 'quit app id "com.geezowl.wiger"' >/dev/null 2>&1 || pkill -x Wiger || true
   sleep 1
