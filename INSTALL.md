@@ -1,0 +1,46 @@
+## Installation
+
+Wiger needs macOS 14 (Sonoma) or later, on Apple Silicon or Intel. It is free but not notarized by Apple, so how you install it decides whether macOS asks you to confirm it. Options 1 and 2 open Wiger right away.
+
+### Option 1: Terminal (recommended)
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/geezowl/wiger/main/install.sh | bash
+```
+
+Downloads the latest release, installs `Wiger.app` into Applications (replacing an older copy), and opens it. Run the same command again to update.
+
+### Option 2: Homebrew
+
+```sh
+brew tap geezowl/wiger https://github.com/geezowl/wiger
+brew install --cask geezowl/wiger/wiger
+```
+
+Update with `brew update && brew upgrade --cask geezowl/wiger/wiger`.
+
+### Option 3: DMG (the .app)
+
+1. Download `Wiger-<version>.dmg` from [Releases](https://github.com/geezowl/wiger/releases/latest), open it, and drag `Wiger.app` into **Applications**.
+2. Open `Wiger.app`. macOS says **"Wiger.app" Not Opened**. Click **Done** (not Move to Trash).
+3. Open **System Settings → Privacy & Security** and scroll down to **Security**. Next to *"Wiger.app" was blocked to protect your Mac*, click **Open Anyway**, then enter your password.
+4. Click **Open** in the dialog that follows. macOS remembers this, so you only do it once per install.
+
+Or skip steps 2 to 4 by running this in Terminal after step 1:
+
+```sh
+xattr -dr com.apple.quarantine /Applications/Wiger.app
+```
+
+### First launch: permissions
+
+Wiger lives in the menu bar. Its menu shows a **Permissions** card on first launch:
+
+- **Accessibility** (required): lets Wiger take over ⌘⇥ and read, focus and close windows.
+- **Screen Recording** (optional): live window previews. Without it, cards show the app icon.
+
+Click **Grant**, then turn Wiger on in **System Settings → Privacy & Security**. ⌘⇥ starts working as soon as Accessibility is allowed. Permissions are kept when you update.
+
+### Uninstall
+
+Quit Wiger from its menu, then delete `/Applications/Wiger.app`, or run `brew uninstall --cask --zap geezowl/wiger/wiger`.
