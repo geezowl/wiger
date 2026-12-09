@@ -46,6 +46,11 @@ Wiger lives in the menu bar. Its menu shows a **Permissions** card on first laun
 
 Click **Grant**, then turn Wiger on in **System Settings → Privacy & Security**. ⌘⇥ starts working as soon as Accessibility is allowed. Permissions are kept when you update.
 
+### Good to know
+
+- While Wiger runs it turns off the macOS ⌘⇥ switcher and turns it back on when it quits. If Wiger ever crashes and ⌘⇥ does nothing, open Wiger again (or log out and back in).
+- If Wiger's menu shows **Secure Input is on**, an app (often *loginwindow* after unlocking the screen, or a password field) is blocking keyboard tools. ⌘⇥ keeps working; to clear it, lock and unlock the screen or leave the password field.
+
 ### Uninstall
 
 Quit Wiger from its menu, then delete `/Applications/Wiger.app`, or run `brew uninstall --cask --zap geezowl/wiger/wiger`.
