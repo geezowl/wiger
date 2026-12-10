@@ -1,6 +1,6 @@
 cask "wiger" do
-  version "1.3.0"
-  sha256 "629ac720d920abaa3a1d885ef587a1ed470a4908ed7ac512fa8d5f01ab10b6dc"
+  version "1.4.0"
+  sha256 "e9c29b547935c2abf091e782826e570f487172a721c2c6bc8c0a1f7f7b3891a8"
 
   url "https://github.com/geezowl/wiger/releases/download/v#{version}/Wiger-#{version}.dmg"
   name "Wiger"
