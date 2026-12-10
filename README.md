@@ -56,7 +56,7 @@ Hover an app's Dock icon to see all its windows, minimized and full-screen ones 
 ### Window Focus
 Dims everything behind the active window, with an adjustable level. Pauses while Stage Manager is on.
 
-All settings live in the menu bar, and every slider has recommended presets.
+All settings live in the menu bar, and every slider snaps to presets.
 
 ### Updates
 When a new version is out, a banner appears at the top of Wiger's menu and a small dot on its menu bar icon. Choose **Update with Homebrew** (runs in the background with a progress bar, then **Restart Now**) or **Download DMG**. Your settings and permissions stay.
