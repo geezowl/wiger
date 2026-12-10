@@ -44,11 +44,11 @@ Or download the DMG and drag `Wiger.app` into Applications. Wiger is not notariz
 - Every window, not just every app, grouped by app and ordered by recent use. The first ⌘⇥ jumps to the app you used before.
 - Live previews; minimized, hidden, full-screen and Split View windows are marked. Full-screen windows get their own section.
 - Three styles: **Grid**, **Card Stack** (hover a stack to fan it open) and **Windows Only**.
-- Sections by category (Browsers, Chat, Productivity, Development, ...), each app movable to another section.
+- Sections by category (Browsers, Chat, Productivity, Development, ...): rename them, change their icon, colour and order, or create your own, and move any app into another section.
 - Vertical or horizontal scrolling when windows don't fit on screen; adjustable preview size.
 - Full-screen Liquid Glass backdrop with adjustable transparency and darkness.
 - Multi-monitor: shows only the windows on the display you're on.
-- Keys: ⌘⇥ / ⌘⇧⇥ cycle · ⌘\` next app · arrow keys move in any direction · **W** close · **M** minimize · **H** hide · **Q** quit · Esc cancel. A quick ⌘⇥ tap switches instantly.
+- Keys: ⌘⇥ / ⌘⇧⇥ cycle · ⌘\` next app · arrow keys move in any direction · **W** or the card's ✕ close (the app quits when it was its last window) · **M** minimize · **H** hide · **Q** quit · Esc cancel. A quick ⌘⇥ tap switches instantly.
 
 ### Dock Previews
 Hover an app's Dock icon to see all its windows, minimized and full-screen ones included. Click to open, × to close.
