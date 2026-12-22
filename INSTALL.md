@@ -37,9 +37,13 @@ xattr -dr com.apple.quarantine /Applications/Wiger.app
 
 Wiger checks for new releases. When one is out, a banner appears at the top of its menu: **Update with Homebrew** or **Download DMG**. Neither triggers the security prompt, and your permissions stay.
 
+### First launch: sign in
+
+Wiger asks you to sign in once with a free Geezowl account. Enter your email, then the 8-digit code we send you (check Spam if it doesn't arrive). No password. You stay signed in, also offline. See [Privacy](https://github.com/geezowl/wiger#privacy) for what is kept with your account.
+
 ### First launch: permissions
 
-Wiger lives in the menu bar. Its menu shows a **Permissions** card on first launch:
+Wiger lives in the menu bar. After you sign in, its menu shows a **Permissions** card:
 
 - **Accessibility** (required): lets Wiger take over ⌘⇥ and read, focus and close windows.
 - **Screen Recording** (optional): live window previews. Without it, cards show the app icon.

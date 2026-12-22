@@ -63,13 +63,23 @@ When a new version is out, a banner appears at the top of Wiger's menu and a sma
 
 ## Privacy
 
-Window previews stay in memory and are never saved or sent anywhere. The only network request is the update check, a plain request to this repo's Releases page with no data about you; turn it off in **General → Check for updates**.
+Window previews stay in memory and are never saved or sent anywhere. Wiger never reads or sends window contents, window titles, app names or files.
+
+Wiger needs a free Geezowl account: you sign in with your email and a one-time code, no password. With your account, Wiger keeps the following on Geezowl's server so the app can be improved:
+
+- **Account:** your email address, and when you joined and last used Wiger.
+- **Your Mac, once a day:** Wiger and macOS version, Mac model, chip, memory, number and size of displays, language, region and time zone, and whether Wiger came from Homebrew or the DMG.
+- **Country:** worked out on the server from your connection. Your IP address is not stored.
+- **Settings:** which Wiger features are on (switcher style, Dock Previews, Window Focus and similar).
+- **Only when you send them:** your feedback, and a crash report if Wiger quits unexpectedly and you choose **Send Report**.
+
+The update check is a plain request to this repo's Releases page with no data about you; turn it off in **General → Check for updates**.
 
 ## Support and follow
 
 Wiger is free. If it helps you, you can [buy me a coffee on Saweria](https://saweria.co/geezowl) ☕
 
-Follow Geezowl on [Instagram](https://www.instagram.com/geezowl), [TikTok](https://tiktok.com/@geezowl) and [YouTube](https://www.youtube.com/@geezowl_tv).
+Follow Geezowl on [Instagram](https://www.instagram.com/geezowl), [TikTok](https://www.tiktok.com/@geezowl.tt) and [YouTube](https://www.youtube.com/@geezowl_tv).
 
 ## License
 
